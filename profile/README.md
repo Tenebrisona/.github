@@ -19,7 +19,7 @@ The Keeper narrates; Tenebrisona takes care of the sound. It knows the Sanity ru
 | Project | What it is | Status |
 |---|---|---|
 | [tenebrisona-app](https://github.com/Tenebrisona/tenebrisona-app) | Desktop app for Windows, in English and Portuguese | In development |
-| tenebrisona-web | The official website, [tenebrisona.com](https://tenebrisona.com) | Planned |
+| tenebrisona-web | The official website, [tenebrisona.com](https://tenebrisona.com) | Live |
 | audio-packs | CC0 audio packs and community presets | Planned |
 
 **Take part:** [ask or share an idea](https://github.com/Tenebrisona/tenebrisona-app/discussions) · [report a bug](https://github.com/Tenebrisona/tenebrisona-app/issues) · [contribute](https://github.com/Tenebrisona/tenebrisona-app/blob/main/CONTRIBUTING.md)
@@ -31,7 +31,7 @@ O Guardião narra; o Tenebrisona cuida do som. Ele conhece as regras de Sanidade
 | Projeto | O que é | Situação |
 |---|---|---|
 | [tenebrisona-app](https://github.com/Tenebrisona/tenebrisona-app) | App desktop para Windows, em português e inglês | Em desenvolvimento |
-| tenebrisona-web | O site oficial, [tenebrisona.com](https://tenebrisona.com) | Planejado |
+| tenebrisona-web | O site oficial, [tenebrisona.com](https://tenebrisona.com) | Live |
 | audio-packs | Pacotes de áudio CC0 e presets da comunidade | Planejado |
 
 **Participe:** [pergunte ou traga uma ideia](https://github.com/Tenebrisona/tenebrisona-app/discussions) · [avise de um problema](https://github.com/Tenebrisona/tenebrisona-app/issues) · [contribua](https://github.com/Tenebrisona/tenebrisona-app/blob/main/CONTRIBUTING.md#português)
